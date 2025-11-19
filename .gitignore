@@ -1,0 +1,81 @@
+# ------------------------------
+#  THE PARTH SHAH — GITIGNORE
+#  Executive-Level Repo Hygiene
+# ------------------------------
+
+# ======= System Files =======
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ======= VS Code =======
+.vscode/
+.history/
+*.code-workspace
+
+# ======= Python Caches (future-proof) =======
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ======= Temporary / Backup Files =======
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*.swo
+~$*
+
+# ======= Excel Temporary Files =======
+*.xlsx~
+*.xlsm~
+*.xlsb~
+*.lock
+
+# ======= Node / JS =======
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ======= Logs =======
+*.log
+logs/
+
+# ======= Environments =======
+.env
+.env.*
+.venv/
+venv/
+
+# ======= macOS Spotlight & Trash =======
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# ======= Git LFS Originals =======
+*.xlsx.original
+*.mp4.original
+*.gif.original
+*.png.original
+
+# ======= Build / Output folders =======
+build/
+dist/
+cache/
+output/
+
+# ======= IDE Metadata =======
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ======= Jupyter (optional) =======
+.ipynb_checkpoints/
+
+# ======= Misc =======
+*.autosave
+*.tmp.*
